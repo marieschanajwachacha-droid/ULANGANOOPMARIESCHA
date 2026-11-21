@@ -1,0 +1,31 @@
+KlinikzsaskiaPaket1/
+│
+├── index.php
+├── koneksi.php
+├── composer.json
+│
+├── tools/
+│   ├── pedomanpaket1.docx
+│   ├── strukturdb.sql
+│   └── strukturapk.txt
+│
+├── src/
+│   ├── Models/
+│   │   └── Pasien.php
+│   │
+│   └── Controllers/
+│       └── PasienController.php
+│
+├── views/
+│   └── Pasien/
+│       ├── index.php
+│       ├── create.php
+│       ├── edit.php
+│       └── show.php
+│
+├── assets/
+│   ├── images/
+│   │   └── pasien
+│   └── style.css
+│
+└── vendor/
