@@ -1,0 +1,83 @@
+klinikahmadipaket4/
+│
+├── index.php
+├── koneksi.php
+├── composer.json
+│
+├── tools/
+│   ├── pedomanpaket4.docx
+│   ├── strukturdb.sql
+│   └── strukturapk.txt
+│
+├── src/
+│   ├── Models/
+│   │   ├── User.php
+│   │   ├── Pasien.php
+│   │   ├── Merk.php
+│   │   ├── Kategori.php
+│   │   ├── Obat.php
+│   │   ├── Dokter.php
+│   │   ├── JadwalDokter.php
+│   │   ├── Kunjungan.php
+│   │   ├── DetilKunjungan.php
+│   │   └── PendaftaranCheckup.php
+│   │
+│   └── Controllers/
+│       ├── LandingController.php
+│       ├── AuthController.php
+│       ├── DashboardController.php
+│       ├── UserController.php
+│       ├── PasienController.php
+│       ├── MerkController.php
+│       ├── KategoriController.php
+│       ├── ObatController.php
+│       ├── DokterController.php
+│       ├── JadwalDokterController.php
+│       ├── KunjunganController.php
+│       ├── DetilKunjunganController.php
+│       ├── PendaftaranCheckupController.php
+│       └── LaporanController.php
+│
+├── views/
+│   ├── component/
+│   │   ├── landing/
+│   │   │   ├── navbar.php
+│   │   │   └── footer.php
+│   │   ├── user/
+│   │   │   ├── navbar.php
+│   │   │   ├── sidebar.php
+│   │   │   └── footer.php
+│   │   ├── header.php
+│   │   └── footerjs.php
+│   │  
+│   ├── Landing/
+│   │   ├── home.php
+│   │   ├── daftardokter.php
+│   │   ├── detildokter.php
+│   │   ├── daftarobat.php
+│   │   ├── detilobat.php
+│   │   ├── kontak.php
+│   │   └── tentang.php
+│   │
+│   ├── Auth/
+│   ├── Dashboard/
+│   ├── User/CRUD(index,create.edit.show)
+│   ├── Pasien/CRUD(index,edit.show)
+│   ├── Merk/CRUD(index,edit.show)
+│   ├── Kategori/CRUD(index,edit.show)
+│   ├── Obat/CRUD(index,create.edit.show)
+│   ├── Dokter/CRUD(index,create.edit.show)
+│   ├── JadwalDokter/CRUD(index,create.edit.show)
+│   ├── Kunjungan/CRUD(index,create.edit.show)
+│   ├── DetilKunjungan/CRUD(index,create.edit.index)
+│   └── PendaftaranCheckup/CRUD(index,create.edit.show)
+│   └── laporan(laporanharian,cetaklaporanharian.laporanbulanan,cetaklaporanbulanan,laporantahunan,cetaklaporantahunan)
+│
+├── assets/
+│   └── images/
+│       ├── user/
+│       ├── pasien/
+│       ├── dokter/
+│       └── obat/
+│
+└── vendor/
